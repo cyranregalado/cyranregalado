@@ -1,4 +1,3 @@
-[Uploading PROFILE_README_DRAFT.md…]()
 # Hi, I'm Cyran Regalado 👋
 
 ### Data Analytics | Python Automation | SQL | Business Intelligence | eCommerce Integrations
@@ -14,12 +13,12 @@ I build practical data solutions that streamline reporting, automate repeatable 
 - Data validation and reconciliation
 
 ## Featured Portfolio Demonstrations
-- [Retailer Data Ingestion Demo](./01-retailer-data-ingestion-demo)
-- [Commerce Catalog & Inventory API Demo](./02-commerce-catalog-inventory-api-demo)
-- [Vendor Reporting Pipeline Demo](./03-vendor-reporting-pipeline-demo)
-- [Marketplace Inventory Safety Demo](./04-marketplace-inventory-safety-demo)
-- [Supplier GraphQL Pagination Demo](./05-supplier-graphql-pagination-demo)
-- [Order & Supply Data Quality Demo](./06-order-supply-data-quality-demo)
+- [Retailer Data Ingestion Demo](https://github.com/cyranregalado/python-automation-portfolio/tree/main/01-retailer-data-ingestion-demo)
+- [Commerce Catalog & Inventory API Demo](https://github.com/cyranregalado/python-automation-portfolio/tree/main/02-commerce-catalog-inventory-api-demo)
+- [Vendor Reporting Pipeline Demo](https://github.com/cyranregalado/python-automation-portfolio/tree/main/03-vendor-reporting-pipeline-demo)
+- [Marketplace Inventory Safety Demo](https://github.com/cyranregalado/python-automation-portfolio/tree/main/04-marketplace-inventory-safety-demo)
+- [Supplier GraphQL Pagination Demo](https://github.com/cyranregalado/python-automation-portfolio/tree/main/05-supplier-graphql-pagination-demo)
+- [Order & Supply Data Quality Demo](https://github.com/cyranregalado/python-automation-portfolio/tree/main/06-order-supply-data-quality-demo)
 
 ## Tools
 Python · SQL · Pandas · Excel · Power BI · Sisense · REST APIs · GraphQL · Selenium · Power Query
